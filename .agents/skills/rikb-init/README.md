@@ -13,3 +13,5 @@ The project keeps `rikb/` in Git so a teammate cloning it receives the same know
 Use a writable project directory. The standalone skill includes Golden in `assets/golden_rikb/`. Copy the entire `rikb-init` folder into `~/.codex/skills/`, open the target project in a fresh Codex session, and invoke `$rikb-init`. Python 3.9 or later runs the installer. An existing installation can use its pinned framework. Git is needed to verify tracking, and Python runs the validators. With read-only access you can still get an inventory and the steps required to finish.
 
 [Skill instructions](SKILL.md)
+
+Maintainers can point their personal `skills/rikb-init` entry directly at Golden’s `skills/adapters/rikb-init/`. In an initialized host, `$rikb-upgrade` uses the live Golden launcher through that link. Packaged installations continue to use the bundled launcher.

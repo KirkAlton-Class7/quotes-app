@@ -34,6 +34,8 @@ and health checks do not mutate knowledge. Requested knowledge updates preserve
 IDs, evidence and snapshots and synchronize owning artifacts, index and manifest.
 Read `rikb/framework/rikb-codex-skills.md` for tool commands and installation limits.
 The framework is methodology; project facts belong in `rikb/` outside `framework/`.
+Use $vault-sanitize before writing potentially sensitive evidence and $vault-review for human review.
+Always exclude rikb/vault from normal retrieval, indexing, snapshots, and generated reports.
 For Terraform style tasks, follow the extension registry linked from the core registry.
 Use local instructions and applicable approved guidance for routine work. Load the
 style-discovery skill only for explicit discovery or refresh.
@@ -87,7 +89,7 @@ def plan(source: Path, target: Path, upgrade: bool = False) -> tuple[dict[Path, 
         if not path.is_file() or path.name == '.DS_Store':
             continue
         folder, *resource = path.relative_to(adapters).parts
-        if not resource or not re.fullmatch(r'rikb-[a-z0-9]+(?:-[a-z0-9]+)*', folder):
+        if not resource or not (folder in {'vault-review', 'vault-sanitize'} or re.fullmatch(r'rikb-[a-z0-9]+(?:-[a-z0-9]+)*', folder)):
             raise ValueError(f'Unexpected skill asset: {path.relative_to(source)}')
         data = path.read_bytes()
         files[Path('rikb/framework') / path.relative_to(source)] = data
@@ -100,6 +102,12 @@ def plan(source: Path, target: Path, upgrade: bool = False) -> tuple[dict[Path, 
         for path in sorted((source / folder).glob('*')):
             if path.is_file() and path.suffix in {'.py', '.yaml'} and path.name != Path(__file__).name:
                 files[Path('rikb') / path.relative_to(source)] = path.read_bytes()
+    # Ignore only private cases, including in a fresh clone.
+    ignore_file = Path('rikb/.gitignore')
+    if not (target / ignore_file).exists() or (target / ignore_file).read_bytes() == b'/vault/\n':
+        files[ignore_file] = b'/vault/\n'
+    elif b'/vault/' not in (target / ignore_file).read_bytes().splitlines():
+        raise ValueError('Add /vault/ to the existing rikb/.gitignore before upgrading')
     for name in ('retrieval-policy.yaml', 'path-policy.yaml'):
         # Existing local policies are repository-owned, not installer-owned.
         if not (target / 'rikb' / name).exists():

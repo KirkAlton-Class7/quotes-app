@@ -3,7 +3,7 @@
   "files": [
     {
       "repo_relative_path": ".agents/rikb.md",
-      "sha256": "07a6c421c722500bf972ea4e75683fa34af0cfa2113d7c807a49755890569dac"
+      "sha256": "0a42358372436a1991d695867be30bd804cdd5bb7fde220e8a047565cdef0a60"
     },
     {
       "repo_relative_path": ".agents/skills/rikb-brainstorm/README.md",
@@ -39,11 +39,11 @@
     },
     {
       "repo_relative_path": ".agents/skills/rikb-init/README.md",
-      "sha256": "f34b425507c3b63c32cab34a8129a715fbf759e2b9a6e2f634c02a7baaf3305e"
+      "sha256": "99e6e306bacb6714dbc8552b6555cad95fbd8b1a7626ac57f4de9eb339b13be8"
     },
     {
       "repo_relative_path": ".agents/skills/rikb-init/SKILL.md",
-      "sha256": "58a8fd4fcac1c66a2efa99052f8f2bb167ee9f30e0e074519fe5837e10cb7b24"
+      "sha256": "4da84036e33bc47412ab5a04490420d6a5d68b732ccb0faa8295ccf4a7fe1449"
     },
     {
       "repo_relative_path": ".agents/skills/rikb-overview/README.md",
@@ -94,8 +94,40 @@
       "sha256": "52bbcfe96e94a815205b58a6b12110600af467c8355dd3c1dcba354c8fea7b3c"
     },
     {
+      "repo_relative_path": ".agents/skills/rikb-upgrade/README.md",
+      "sha256": "7c7a20ef783cca0489c7cac60f50767c48678d369a549eae129a9ccdce31ae03"
+    },
+    {
+      "repo_relative_path": ".agents/skills/rikb-upgrade/SKILL.md",
+      "sha256": "0bd503ab111e385fa39b2fe19d516bcf01894a8ca819c129a984dc0b9da2d3d1"
+    },
+    {
+      "repo_relative_path": ".agents/skills/rikb-upgrade/upgrade.py",
+      "sha256": "4e8253b36c8a299b3e6a84f3f35bb7fdde872102cafb7b4c0896c4928891f694"
+    },
+    {
+      "repo_relative_path": ".agents/skills/vault-review/README.md",
+      "sha256": "7741b9f49fe54e6ff47cc2ed73ee5ea1a22dd5c0ad3a87fa9aab1dc496943b67"
+    },
+    {
+      "repo_relative_path": ".agents/skills/vault-review/SKILL.md",
+      "sha256": "420520c64dc638806f2d27d0bf4aa5a0bac818ffed5461cecceaf8ddf2d3bc0a"
+    },
+    {
+      "repo_relative_path": ".agents/skills/vault-sanitize/README.md",
+      "sha256": "9e4e889106f376bd9e871033afa7ad45253277a7f7e514d72dac8bf1ee4aa229"
+    },
+    {
+      "repo_relative_path": ".agents/skills/vault-sanitize/SKILL.md",
+      "sha256": "9ae838ab277252cff26b5750baad9807afef579780319bb60f9c7fec71c85f7d"
+    },
+    {
+      "repo_relative_path": "rikb/.gitignore",
+      "sha256": "419103b827c3fed80aafd0d45db60c0a1419018e4d202eafbcf38c2ed39965e1"
+    },
+    {
       "repo_relative_path": "rikb/framework/README.md",
-      "sha256": "ec7869b6bb1e19fc5d37416595d778237226bf27fa52e72b03b091d881cc3f59"
+      "sha256": "2e860d7085de1ef4be38da73b42df6759559bc0f6ca2ff0db000e9a3b0168669"
     },
     {
       "repo_relative_path": "rikb/framework/path-policy.yaml",
@@ -223,7 +255,7 @@
     },
     {
       "repo_relative_path": "rikb/framework/rikb-artifact-contracts.md",
-      "sha256": "52a234b8f49e3492bd10d3c58fc47f96694fc4c1d7ec00381e5072adca2f6fa5"
+      "sha256": "1433cdb76af92f571997e957ff4086ff87aa6614b5a011cb5eb4133daebac1f9"
     },
     {
       "repo_relative_path": "rikb/framework/rikb-bootstrap-scaffold.md",
@@ -259,7 +291,7 @@
     },
     {
       "repo_relative_path": "rikb/framework/rikb-system-prompt.md",
-      "sha256": "f2034678a5d45417e1166f933357d274d9cf70cc6d5b2e157b94c518fc2541e6"
+      "sha256": "fd583ee74430450f3e07c25db5da5350e044752888dc5c28e9d783af94c964eb"
     },
     {
       "repo_relative_path": "rikb/framework/schemas/path-reference.schema.yaml",
@@ -268,6 +300,14 @@
     {
       "repo_relative_path": "rikb/framework/schemas/retrieval-policy.schema.yaml",
       "sha256": "ada971afbf2ab7296a7fa64b2a0e1ae86c5f8f10732ed832076fb23c191af68f"
+    },
+    {
+      "repo_relative_path": "rikb/framework/schemas/vault-private.schema.yaml",
+      "sha256": "58dc099f994ca177245cc21ab010246b7332534da927011ffd38a8f0324e6525"
+    },
+    {
+      "repo_relative_path": "rikb/framework/schemas/vault-public.schema.yaml",
+      "sha256": "748326b751a32967ef410ec3be02435f415af03f56624ec4a0c5dc580ec25c29"
     },
     {
       "repo_relative_path": "rikb/framework/skills/README.md",
@@ -307,11 +347,11 @@
     },
     {
       "repo_relative_path": "rikb/framework/skills/adapters/rikb-init/README.md",
-      "sha256": "f34b425507c3b63c32cab34a8129a715fbf759e2b9a6e2f634c02a7baaf3305e"
+      "sha256": "99e6e306bacb6714dbc8552b6555cad95fbd8b1a7626ac57f4de9eb339b13be8"
     },
     {
       "repo_relative_path": "rikb/framework/skills/adapters/rikb-init/SKILL.md",
-      "sha256": "58a8fd4fcac1c66a2efa99052f8f2bb167ee9f30e0e074519fe5837e10cb7b24"
+      "sha256": "4da84036e33bc47412ab5a04490420d6a5d68b732ccb0faa8295ccf4a7fe1449"
     },
     {
       "repo_relative_path": "rikb/framework/skills/adapters/rikb-overview/README.md",
@@ -362,8 +402,36 @@
       "sha256": "52bbcfe96e94a815205b58a6b12110600af467c8355dd3c1dcba354c8fea7b3c"
     },
     {
+      "repo_relative_path": "rikb/framework/skills/adapters/rikb-upgrade/README.md",
+      "sha256": "7c7a20ef783cca0489c7cac60f50767c48678d369a549eae129a9ccdce31ae03"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/rikb-upgrade/SKILL.md",
+      "sha256": "0bd503ab111e385fa39b2fe19d516bcf01894a8ca819c129a984dc0b9da2d3d1"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/rikb-upgrade/upgrade.py",
+      "sha256": "4e8253b36c8a299b3e6a84f3f35bb7fdde872102cafb7b4c0896c4928891f694"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/vault-review/README.md",
+      "sha256": "7741b9f49fe54e6ff47cc2ed73ee5ea1a22dd5c0ad3a87fa9aab1dc496943b67"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/vault-review/SKILL.md",
+      "sha256": "420520c64dc638806f2d27d0bf4aa5a0bac818ffed5461cecceaf8ddf2d3bc0a"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/vault-sanitize/README.md",
+      "sha256": "9e4e889106f376bd9e871033afa7ad45253277a7f7e514d72dac8bf1ee4aa229"
+    },
+    {
+      "repo_relative_path": "rikb/framework/skills/adapters/vault-sanitize/SKILL.md",
+      "sha256": "9ae838ab277252cff26b5750baad9807afef579780319bb60f9c7fec71c85f7d"
+    },
+    {
       "repo_relative_path": "rikb/framework/skills/core-skills.yaml",
-      "sha256": "25f7b79303f2f8bbcda309616c1a775e175d5b06e2dc7789d78a6fb8003c14fa"
+      "sha256": "053e7378dfb46677327002159883859237da9911846b578107d7e85144f7d527"
     },
     {
       "repo_relative_path": "rikb/framework/skills/extensions/repository-make-runbook/README.md",
@@ -395,19 +463,23 @@
     },
     {
       "repo_relative_path": "rikb/framework/tools/rikb_health_check.py",
-      "sha256": "d8d121bb648c4d9e6a8dd8d7d175bc86479ca38871ba9c23cc003379723ddf8c"
+      "sha256": "201df18d174b26a22d30fe2be505d156a5e338282229bdb3f3a9977d7edde945"
     },
     {
       "repo_relative_path": "rikb/framework/tools/rikb_install_codex_skills.py",
-      "sha256": "e5764495b8782dcc0ab88fe3d91df5dc26899e339f23881efb44908801710331"
+      "sha256": "892801473bfcfef748ca3221f34cc372da20b947cbf0268dd4d98a736565da54"
     },
     {
       "repo_relative_path": "rikb/framework/tools/rikb_validate_paths.py",
-      "sha256": "3adabbee14cc36fedac12254e2e7604bad671e1d2ba0078288b11b7236368777"
+      "sha256": "c1754b1d34fc12e38a76c87f9e183c8340f322a80f912b7110c5d947d05f9913"
     },
     {
       "repo_relative_path": "rikb/framework/tools/rikb_validate_retrieval_policy.py",
       "sha256": "1e44e30190ecd0106b3709adeecf306e826f71fc903efe3b0df05300d158e6f2"
+    },
+    {
+      "repo_relative_path": "rikb/framework/tools/rikb_vault.py",
+      "sha256": "01245b4cab3d35c20cc0cb83a6a447d27a29d77e79011d0cbeb856db84bcd19e"
     },
     {
       "repo_relative_path": "rikb/schemas/path-reference.schema.yaml",
@@ -418,16 +490,28 @@
       "sha256": "ada971afbf2ab7296a7fa64b2a0e1ae86c5f8f10732ed832076fb23c191af68f"
     },
     {
+      "repo_relative_path": "rikb/schemas/vault-private.schema.yaml",
+      "sha256": "58dc099f994ca177245cc21ab010246b7332534da927011ffd38a8f0324e6525"
+    },
+    {
+      "repo_relative_path": "rikb/schemas/vault-public.schema.yaml",
+      "sha256": "748326b751a32967ef410ec3be02435f415af03f56624ec4a0c5dc580ec25c29"
+    },
+    {
       "repo_relative_path": "rikb/tools/rikb_health_check.py",
-      "sha256": "d8d121bb648c4d9e6a8dd8d7d175bc86479ca38871ba9c23cc003379723ddf8c"
+      "sha256": "201df18d174b26a22d30fe2be505d156a5e338282229bdb3f3a9977d7edde945"
     },
     {
       "repo_relative_path": "rikb/tools/rikb_validate_paths.py",
-      "sha256": "3adabbee14cc36fedac12254e2e7604bad671e1d2ba0078288b11b7236368777"
+      "sha256": "c1754b1d34fc12e38a76c87f9e183c8340f322a80f912b7110c5d947d05f9913"
     },
     {
       "repo_relative_path": "rikb/tools/rikb_validate_retrieval_policy.py",
       "sha256": "1e44e30190ecd0106b3709adeecf306e826f71fc903efe3b0df05300d158e6f2"
+    },
+    {
+      "repo_relative_path": "rikb/tools/rikb_vault.py",
+      "sha256": "01245b4cab3d35c20cc0cb83a6a447d27a29d77e79011d0cbeb856db84bcd19e"
     }
   ]
 }
