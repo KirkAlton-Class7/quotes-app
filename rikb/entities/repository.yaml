@@ -1,0 +1,7 @@
+id: REPO-001
+type: repository
+name: KirkAlton-Class7/quotes-app
+repo_root_anchor: ${runtime:repo_root}
+evidence:
+  - EVID-001
+last_updated: "2026-12-14T02:50:51+00:00"

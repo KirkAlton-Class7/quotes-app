@@ -1,0 +1,8 @@
+schema: rikb-validation.v1
+status: baseline
+checks:
+  - RIKB health
+  - path portability
+  - retrieval policy
+  - Git tracking
+scope: Pre-publication checks; application behavior is unverified.

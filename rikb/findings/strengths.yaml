@@ -1,0 +1,5 @@
+strengths:
+  - id: STR-001
+    statement: A root README is available for project onboarding.
+    evidence:
+      - EVID-002

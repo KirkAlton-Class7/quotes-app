@@ -1,0 +1,222 @@
+entities:
+  - REPO-001
+artifacts:
+  - path: README.md
+    artifact_type: README
+  - path: entities/repository.yaml
+    artifact_type: entities
+  - path: evidence/assumptions.yaml
+    artifact_type: evidence
+  - path: evidence/observations.yaml
+    artifact_type: evidence
+  - path: evidence/unknowns.yaml
+    artifact_type: evidence
+  - path: findings/evidence.yaml
+    artifact_type: findings
+  - path: findings/findings.yaml
+    artifact_type: findings
+  - path: findings/risks.yaml
+    artifact_type: findings
+  - path: findings/strengths.yaml
+    artifact_type: findings
+  - path: framework/README.md
+    artifact_type: framework
+  - path: framework/installation.json
+    artifact_type: framework
+  - path: framework/path-policy.yaml
+    artifact_type: framework
+  - path: framework/prompts/README.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/README.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/add-or-edit-feature-safely.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/behavior-preserving-modernization.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/dry-refactor.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/finish-repository-safely.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/language-migration-refactor.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/repository-evolution.md
+    artifact_type: framework
+  - path: framework/prompts/ai_assisted_development_refactoring/terraform-module-refactor.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/code-quality-audit.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/documentation-gap-analysis.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/repository-health-dashboard.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/repository-maturity-scorecard.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/repository-structure-review.md
+    artifact_type: framework
+  - path: framework/prompts/repository_auditing/technical-debt-assessment.md
+    artifact_type: framework
+  - path: framework/prompts/rikb-quick-start.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/README.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/knowledge-aware-refactoring-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/language-migration-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/repository-evolution-planning-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/repository-maturity-assessment-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/repository-readiness-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/technical-debt-prioritization-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/terraform-module-modernization-workflow.md
+    artifact_type: framework
+  - path: framework/prompts/workflow_optimization/workflow-opportunity-assessment.md
+    artifact_type: framework
+  - path: framework/repo-analysis-framework.md
+    artifact_type: framework
+  - path: framework/repository-structure.md
+    artifact_type: framework
+  - path: framework/repository-systems-analysis-system-prompt.md
+    artifact_type: framework
+  - path: framework/retrieval-policy.yaml
+    artifact_type: framework
+  - path: framework/rikb-agent-orchestration.md
+    artifact_type: framework
+  - path: framework/rikb-artifact-contracts.md
+    artifact_type: framework
+  - path: framework/rikb-bootstrap-scaffold.md
+    artifact_type: framework
+  - path: framework/rikb-codex-skills.md
+    artifact_type: framework
+  - path: framework/rikb-health-workflow.md
+    artifact_type: framework
+  - path: framework/rikb-init.md
+    artifact_type: framework
+  - path: framework/rikb-integrity-model.md
+    artifact_type: framework
+  - path: framework/rikb-layout.md
+    artifact_type: framework
+  - path: framework/rikb-ontology.md
+    artifact_type: framework
+  - path: framework/rikb-skill-interface.md
+    artifact_type: framework
+  - path: framework/rikb-system-prompt.md
+    artifact_type: framework
+  - path: framework/schemas/path-reference.schema.yaml
+    artifact_type: framework
+  - path: framework/schemas/retrieval-policy.schema.yaml
+    artifact_type: framework
+  - path: framework/skills/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-brainstorm/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-brainstorm/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-compare/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-compare/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-health/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-health/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-impact/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-impact/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-init/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-init/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-overview/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-overview/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-plan/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-plan/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-query/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-query/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-refactor/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-refactor/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-skills/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-skills/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-update/README.md
+    artifact_type: framework
+  - path: framework/skills/adapters/rikb-update/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/core-skills.yaml
+    artifact_type: framework
+  - path: framework/skills/extensions.yaml
+    artifact_type: framework
+  - path: framework/skills/extensions/repository-make-runbook/README.md
+    artifact_type: framework
+  - path: framework/skills/extensions/repository-make-runbook/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/extensions/repository-make-runbook/references/rikb-workflow.md
+    artifact_type: framework
+  - path: framework/skills/extensions/terraform-style-discovery/README.md
+    artifact_type: framework
+  - path: framework/skills/extensions/terraform-style-discovery/SKILL.md
+    artifact_type: framework
+  - path: framework/skills/extensions/terraform-style-discovery/references/rikb-workflow.md
+    artifact_type: framework
+  - path: framework/tools/rikb_health_check.py
+    artifact_type: framework
+  - path: framework/tools/rikb_install_codex_skills.py
+    artifact_type: framework
+  - path: framework/tools/rikb_validate_paths.py
+    artifact_type: framework
+  - path: framework/tools/rikb_validate_retrieval_policy.py
+    artifact_type: framework
+  - path: index.yaml
+    artifact_type: index
+  - path: inventory/directories.yaml
+    artifact_type: inventory
+  - path: inventory/files.yaml
+    artifact_type: inventory
+  - path: manifest.yaml
+    artifact_type: manifest
+  - path: metrics/health.yaml
+    artifact_type: metrics
+  - path: metrics/history.yaml
+    artifact_type: metrics
+  - path: path-policy.yaml
+    artifact_type: path-policy
+  - path: remediation/backlog.yaml
+    artifact_type: remediation
+  - path: remediation/next-actions.yaml
+    artifact_type: remediation
+  - path: reports/engineering-dashboard.md
+    artifact_type: reports
+  - path: reports/executive-summary.md
+    artifact_type: reports
+  - path: reports/repository-intelligence.md
+    artifact_type: reports
+  - path: retrieval-policy.yaml
+    artifact_type: retrieval-policy
+  - path: schemas/path-reference.schema.yaml
+    artifact_type: schemas
+  - path: schemas/retrieval-policy.schema.yaml
+    artifact_type: schemas
+  - path: snapshots/2026_12_14/INIT-226cebc1b3e8.yaml
+    artifact_type: snapshots
+  - path: tools/rikb_health_check.py
+    artifact_type: tools
+  - path: tools/rikb_validate_paths.py
+    artifact_type: tools
+  - path: tools/rikb_validate_retrieval_policy.py
+    artifact_type: tools
+  - path: validation.yaml
+    artifact_type: validation
+unresolved_references: []
